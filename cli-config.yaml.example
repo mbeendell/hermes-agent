@@ -734,7 +734,7 @@ compression:
   # model needs to compress earlier (0.60). The small-context floor (75% for
   # <512K models) still applies on top of per-model overrides.
   # model_thresholds:
-  #   "glm-5.2": 0.40
+  #   "glm-4.5-flash": 0.40
   #   "claude-sonnet": 0.35
   #   "gpt-5": 0.30
 
